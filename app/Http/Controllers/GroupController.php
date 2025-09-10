@@ -73,4 +73,12 @@ class GroupController extends Controller
         $group->delete();
         return redirect()->route('groups.index')->with('success', 'Группа удалена.');
     }
+
+    public function toggleActive(Group $group)
+    {
+        $group->is_active = !$group->is_active;
+        $group->save();
+
+        return redirect()->back()->with('success', 'Статус активности обновлён.');
+    }
 }
