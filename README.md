@@ -23,3 +23,16 @@ $students = $group->students;  // Получает всех студентов �
 ```
 
 Eloquent также поддерживает реляционные связи, такие как "один ко многим" и "многие ко многим".
+
+---
+
+### Install
+```bash
+composer install
+npm install
+npm run build
+cp .env.example .env
+php artisan key:generate
+php artisan migrate --seed
+php artisan serve
+```
